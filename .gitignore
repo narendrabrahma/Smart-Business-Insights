@@ -1,0 +1,42 @@
+
+# Python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# SQLite database and private data
+*.db
+*.sqlite
+*.sqlite3
+*.db-journal
+*.db-shm
+*.db-wal
+backups/
+*.sql
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+logs/
+temp/
+tmp/
+
+# Generated builds
+build/
+dist/
+
+# Generated Windows executable
+SmartBusinessInsights.exe
+
+# IDE files
+.idea/
+.vscode/

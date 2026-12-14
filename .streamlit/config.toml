@@ -1,0 +1,41 @@
+[theme]
+base = "dark"
+primaryColor = "#2563EB"
+backgroundColor = "#0B1220"
+secondaryBackgroundColor = "#111C31"
+codeBackgroundColor = "#16243D"
+textColor = "#F1F5F9"
+linkColor = "#60A5FA"
+borderColor = "#1F304D"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "10px"
+buttonRadius = "8px"
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+codeFontSize = "0.84rem"
+codeTextColor = "#F1F5F9"
+baseFontSize = 14
+baseFontWeight = 400
+headingFontSizes = ["26px", "20px", "17px", "15px", "14px", "12px"]
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.65rem"
+metricValueFontWeight = 700
+linkUnderline = false
+chartCategoricalColors = ["#3B82F6", "#10B981", "#F59E0B", "#F43F5E", "#A855F7", "#06B6D4", "#F97316"]
+dataframeBorderColor = "#1F304D"
+dataframeHeaderBackgroundColor = "#16243D"
+dataframeHeaderTextColor = "#F1F5F9"
+
+[theme.sidebar]
+backgroundColor = "#0E1628"
+secondaryBackgroundColor = "#111C31"
+codeBackgroundColor = "#16243D"
+codeTextColor = "#F1F5F9"
+textColor = "#F1F5F9"
+borderColor = "#1D2D49"
+primaryColor = "#2563EB"
+linkColor = "#60A5FA"
+dataframeHeaderBackgroundColor = "#16243D"
+dataframeBorderColor = "#1F304D"
